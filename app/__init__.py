@@ -1,0 +1,1 @@
+# Capitec Transaction Aggregation API
